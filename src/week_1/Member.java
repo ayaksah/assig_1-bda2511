@@ -29,6 +29,8 @@ public class Member {
 
     @Override
     public String toString() {
-        return "Member{firstName='" + firstName + "', lastName='" + lastName +"'}";
+        return "Member{firstName='" + firstName + "', lastName='" + lastName + '\'' + ", age=" + age +
+                ", membershipType='" + membershipType + '\'' +
+                ", isActive=" + isActive + '}';
     }
 }
