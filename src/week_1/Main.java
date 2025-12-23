@@ -1,6 +1,6 @@
 package week_1;
 public class Main {
-    public static void main(String[] args) {
+    static void main(String[] ignoredArgs) {
         System.out.println("=== Gym Managment System ===\n");
 
         Member m1 = new Member("Ayanat", "Askarkyzy", 18, "Basic", true);
@@ -12,6 +12,8 @@ public class Main {
         System.out.println("--- Objects---");
         System.out.println(m1);
         System.out.println(w1);
+        System.out.println(t1);
+        System.out.println(w2);
 
 
         System.out.println("\n--- Testing Getters/Setters ---");
