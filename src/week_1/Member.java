@@ -26,6 +26,33 @@ public class Member {
         this.firstName = firstName;
     }
 
+    public String getLastName() {
+        return lastName;
+    }
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
+
+    public int getAge() {
+        return age;
+    }
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getMembershipType() {
+        return membershipType;
+    }
+    public void setMembershipType(String membershipType) {
+        this.membershipType = membershipType;
+    }
+
+    public boolean isActive() {
+        return isActive;
+    }
+    public void setActive(boolean active) {
+        isActive = active;
+    }
 
     @Override
     public String toString() {
